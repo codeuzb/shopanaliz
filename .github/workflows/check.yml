@@ -27,7 +27,7 @@ jobs:
           ESKIZ_PASSWORD: ${{ secrets.ESKIZ_PASSWORD }}
           MY_PHONE: ${{ secrets.MY_PHONE }}
           SMS_TEXT: "Bu Eskiz dan test"
-          KEYWORDS: "apple watch, Yandex Stantsiya mini, 17 pro max, umra, uzum bank, ustoz coin"
+          KEYWORDS: "apple watch, Yandex Stantsiya mini, Albert Einstein, 17 pro max, umra, uzum bank, ustoz coin"
         run: python monitor.py
       - name: Holatni saqlash
         run: |
